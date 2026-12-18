@@ -1,0 +1,7 @@
+Pon aquí la canción con el nombre exacto:  play.mp3
+
+Si el archivo está, el juego la usa durante el viaje.
+Si no está, suena la música original del juego.
+
+¿Quieres otro nombre? Cámbialo en index.html, en la línea:
+  cancion: "musica/play.mp3",
